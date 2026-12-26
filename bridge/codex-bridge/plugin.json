@@ -1,0 +1,6 @@
+{
+  "name": "codex-bridge",
+  "displayName": "Codex Bridge",
+  "version": "1.0.0",
+  "description": "Reversible plugin bridging shared local-first project memory rules and Docker MCP Gateway configuration between Codex CLI and Antigravity."
+}
